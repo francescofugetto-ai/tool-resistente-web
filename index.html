@@ -250,10 +250,11 @@ html.js.motore-ko #nomotore{display:block}
 <header class="hero">
   <div class="kicker">Strumento · Ipertensione resistente · ESC 2024</div>
   <h1 class="headline">Ipertensione resistente — è vera, e che cosa si aggiunge</h1>
-  <p class="lede"><strong>Come si usa.</strong> I passi 1–3 descrivono la terapia, le misure e la pseudo-resistenza: ne esce se la resistenza è <strong>vera, apparente o non ancora definibile</strong>, e che cosa manca (Tab. 10–11). Il passo 4 porta il rene, il potassio e i farmaci già provati: ne esce il <strong>passo successivo</strong> della Fig. 22, governato da eGFR e potassio, con la dose della fonte. Il passo 5 dice se la <strong>denervazione renale</strong> è considerabile. <strong>Azzera</strong>, in alto, ricomincia.</p>
+  <p class="lede"><strong>Come si usa.</strong> I passi 1–3 descrivono la terapia, le misure e la pseudo-resistenza: ne esce se la resistenza è <strong>vera, apparente o non ancora definibile</strong>, e che cosa manca (Tab. 10–11). Il passo 4 porta il rene, il potassio e i farmaci già provati: ne esce il <strong>passo successivo</strong> della Fig. 22, governato da eGFR e potassio, con la dose della fonte; per l'eplerenone vale quella della scheda tecnica, più prudente. Il passo 5 dice se la <strong>denervazione renale</strong> è considerabile. <strong>Azzera</strong>, in alto, ricomincia.</p>
   <div class="meta-row">
     <span class="meta-chip"><strong>Fonte</strong> 2024 ESC Guidelines for the management of elevated blood pressure and hypertension, con il supplementare</span>
     <span class="meta-chip"><strong>Calcolo</strong> Tab. 5 p. 3933 · Tab. 10–11 e Rec. Table 12 p. 3950 · Rec. Table 20 p. 3967 · § 9.13 p. 3980 · Fig. 22 e Rec. Table 30 pp. 3981–3982 · Suppl. Tab. S7–S9 pp. 15–16</span>
+    <span class="meta-chip"><strong>Accanto</strong> scheda tecnica dell'eplerenone (4.1–4.5)</span>
   </div>
 </header>
 
@@ -417,7 +418,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card"><h3>Limiti per questo paziente</h3><ul class="lista" id="limiti"></ul></div>
 
 <div class="foot">
-  <strong>Fonte.</strong> McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018 — soglie fuori ambulatorio (Tab. 5, p. 3933), definizione della resistente (Tab. 10, p. 3950), pseudo-resistenza (Tab. 11, p. 3950), invio al centro (Rec. Table 12, p. 3950), denervazione (Rec. Table 20, p. 3967), terapia della resistente (§ 9.13, p. 3980; Fig. 22 e Rec. Table 30, pp. 3981–3982; § 8.3.4, p. 3959). Dosi dal materiale supplementare della stessa linea guida: Tab. S7 e S8 (pp. 15–16), controindicazioni Tab. S9 (p. 16). Ogni numero mostrato porta la pagina.<br><br>
+  <strong>Fonte.</strong> McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018 — soglie fuori ambulatorio (Tab. 5, p. 3933), definizione della resistente (Tab. 10, p. 3950), pseudo-resistenza (Tab. 11, p. 3950), invio al centro (Rec. Table 12, p. 3950), denervazione (Rec. Table 20, p. 3967), terapia della resistente (§ 9.13, p. 3980; Fig. 22 e Rec. Table 30, pp. 3981–3982; § 8.3.4, p. 3959). Dosi dal materiale supplementare della stessa linea guida: Tab. S7 e S8 (pp. 15–16), controindicazioni Tab. S9 (p. 16). Accanto, per l'eplerenone, la scheda tecnica (4.1–4.5; due schede, documenti AIFA del 13/07/2022 e del 19/02/2025), letta il 25/12/2026: vale la più prudente, con la dose della ESC scritta accanto. Ogni numero mostrato porta la pagina o il paragrafo.<br><br>
   Strumento personale di studio e consultazione: <strong>non sostituisce il giudizio clinico né la scheda tecnica</strong>. Dove la fonte non dice come la dose cambia con il rene, lo strumento scrive «DA VERIFICARE» e non mette un numero. Non salva i dati e non li invia in rete.
 </div>
 
@@ -451,6 +452,12 @@ html.js.motore-ko #nomotore{display:block}
        e funzione renale subito dopo l'avvio e poi spesso; eplerenone se lo
        spironolattone non e' tollerato, 50-200 mg/die e spesso due volte al
        giorno; eplerenone non registrato per l'ipertensione in molti paesi.
+     Scheda tecnica dell'eplerenone (AIFA, 13/07/2022 e 19/02/2025), 4.1-4.5 —
+       accanto alla ESC, e fra le due governa la piu' prudente: decisione del
+       medico, 25/12/2026. Il «chi» e l'ordine restano quelli della ESC.
+       4.1: solo scompenso, non ipertensione. 4.2: massimo 50 mg/die; ClCr
+       30-60 si parte da 25 mg a giorni alterni; <50 non oltre 25 mg/die;
+       Tab. 1 per il potassio. 4.3: non si inizia con K >5,0; no con eGFR <30.
      p. 3959 — eplerenone 25 mg non ha abbassato la PA; beta-bloccante
        vasodilatante preferito (labetalolo, carvedilolo, nebivololo); il
        minoxidil solo se tutti gli altri falliscono.
@@ -479,6 +486,7 @@ html.js.motore-ko #nomotore{display:block}
     egfrAnsa: 30,   // Tab. 10, p. 3950; p. 3980
     egfrMRA: 30,    // p. 3980: spironolattone solo >=30; MRA steroidei controindicati <30
     kSpiro: 4.5,    // p. 3980: spironolattone solo con K <=4,5
+    kEpler: 5.0,    // scheda tecnica 4.3: l'eplerenone non si inizia sopra 5,0
     egfrRDN: 40     // Rec. Table 20, p. 3967: III C sotto 40
   };
   var S7 = "Suppl. Tab. S7, p. 15", S8a = "Suppl. Tab. S8, p. 15", S8b = "Suppl. Tab. S8, p. 16";
@@ -520,6 +528,11 @@ html.js.motore-ko #nomotore{display:block}
   function officeAlta(s) { return s.pas >= SOGLIE.office.s || s.pad >= SOGLIE.office.d; }
   function diureticoRichiesto(s) { return s.egfr === null ? null : (s.egfr < SOGLIE.egfrAnsa ? "ansa" : "tia"); }
   function nClassi(s) { var n = 0; if (s.ras === "sub" || s.ras === "max") n++; if (s.ccb === "sub" || s.ccb === "max") n++; if (s.tia === "sub" || s.tia === "max" || s.ansa === "sub" || s.ansa === "max") n++; return n; }
+  // eplerenone, scheda tecnica 4.2: null sotto 30 (controindicato, 4.3) o senza eGFR
+  function doseEpler(e) {
+    if (e === null || e < SOGLIE.egfrMRA) return null;
+    return { alterni: e <= 60, max: e < 50 ? 25 : 50 };
+  }
   function fuoriAlta(s) {
     if (s.fmod === "" || s.fmod === "nd" || s.fs === null || s.fd === null) return null;
     var t = SOGLIE.fuori[s.fmod];
@@ -602,11 +615,11 @@ html.js.motore-ko #nomotore{display:block}
     P.push(sp);
     // 2 eplerenone (al posto dello spironolattone non tollerato o non efficace)
     var ep = { id:"epler", c:"IIa", l:"B" };
-    if (egfrBasso) { ep.stato = "escluso"; ep.motivo = "eGFR &lt;30: MRA steroideo controindicato"; }
-    else if (!spiroFatto && sp.stato === "escluso") { ep.stato = "escluso"; ep.motivo = "la fonte lo prevede al posto dello spironolattone non tollerato o non efficace, non di quello escluso per il potassio; soglia di K per l'eplerenone non riportata — DA VERIFICARE"; }
+    if (egfrBasso) { ep.stato = "escluso"; ep.motivo = "eGFR &lt;30: controindicato, per la ESC come MRA steroideo e per la scheda tecnica (4.3)"; }
+    else if (!spiroFatto && sp.stato === "escluso") { ep.stato = "escluso"; ep.motivo = "la fonte lo prevede al posto dello spironolattone non tollerato o non efficace, non di quello escluso per il potassio" + (k > SOGLIE.kEpler ? "; e sopra 5,0 la scheda tecnica vieta di iniziarlo (4.3)" : ""); }
     else if (!spiroFatto) { ep.stato = "dopo"; ep.motivo = "solo se lo spironolattone non è tollerato o non è efficace"; }
-    else if (kAlto) { ep.stato = "escluso"; ep.motivo = "K &gt;4,5 mmol/L: la fonte non dà una soglia di potassio per l'eplerenone — non proposto, DA VERIFICARE"; }
-    else { ep.stato = "attuale"; ep.motivo = "al posto dello spironolattone " + (s.spiro === "nontoll" ? "non tollerato" : "non efficace") + (k === null ? "; potassio non inserito" : ""); }
+    else if (kAlto) { ep.stato = "escluso"; ep.motivo = k > SOGLIE.kEpler ? "K " + nf(k) + " &gt;5,0 mmol/L: la scheda tecnica vieta di iniziarlo (4.3)" : "K " + nf(k) + " &gt;4,5 mmol/L: non proposto. È il limite che la fonte dà allo spironolattone, tenuto anche qui: scelta nostra. La scheda tecnica vieta di iniziarlo sopra 5,0 (4.3)"; }
+    else { ep.stato = "attuale"; ep.motivo = "al posto dello spironolattone " + (s.spiro === "nontoll" ? "non tollerato" : "non efficace") + (k === null ? "; <b>serve il potassio</b>, prima della dose" : ""); ep.serveK = k === null; }
     P.push(ep);
     // 3 beta-bloccante
     var bb = { id:"bb", c:"IIa", l:"B" }, ci = [];
@@ -632,7 +645,7 @@ html.js.motore-ko #nomotore{display:block}
     var alt = (attuale && attuale.id === "epler" && bb.stato === "pronto") ? "bb" : null;
     if (alt) bb.stato = "alternativa";
     if (attesa) return { passo:null, perche:attesa.motivo, passi:P, attesa:attesa };
-    return { passo: attuale ? attuale.id : null, passi:P, alt:alt };
+    return { passo: attuale ? attuale.id : null, passi:P, alt:alt, serveK: !!(attuale && attuale.id === "epler" && ep.serveK) };
   }
 
   function denervazione(s, cl) {
@@ -667,6 +680,7 @@ html.js.motore-ko #nomotore{display:block}
   function radio(n) { var e = document.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; }
   function nf(v) { return String(Math.round(v * 100) / 100).replace(".", ","); }
   function pgs(p) { return ' <span class="pg">' + p + "</span>"; }
+  function rcp(p) { return pgs("scheda tecnica " + p); }
   function corPill(c, l) { var k = { "I":"c1", "IIa":"c2a", "IIb":"c2b", "III":"c3" }[c]; return '<span class="cor ' + k + '">' + c + "</span>" + (l ? ' <span class="cor ' + k + '" style="opacity:.85">' + l + "</span>" : ""); }
   function nota(g, t) { return '<div class="nota ' + (g || "") + '">' + t + "</div>"; }
   function chip(k, t) { return '<span class="cat ' + k + '">' + t + "</span>"; }
@@ -746,12 +760,12 @@ html.js.motore-ko #nomotore{display:block}
     if (cs.passo === null) {
       hp += '<div class="esito">' + chip("kx", "—") + '<span class="muted">' + cs.perche + "</span></div>";
     } else {
-      var titolo = { spiro:"Spironolattone", epler:"Eplerenone" + (cs.alt ? " oppure beta-bloccante" : ""), bb:"Beta-bloccante", altri:"Centrale, alfa-bloccante, idralazina o risparmiatore di K" }[cs.passo];
+      var titolo = { spiro:"Spironolattone", epler:"Eplerenone" + (cs.serveK ? " (prima serve il potassio)" : "") + (cs.alt ? " oppure beta-bloccante" : ""), bb:"Beta-bloccante", altri:"Centrale, alfa-bloccante, idralazina o risparmiatore di K" }[cs.passo];
       hp += '<div class="esito"><span class="big">' + titolo + "</span>" + corPill("IIa", "B") + "</div>";
     }
     if (cs.passi.length) {
       var ICO = { attuale:"→", escluso:"✗", fatto:"✓", dopo:"·", pronto:"·", attesa:"?", alternativa:"↔" };
-      var NOMEP = { spiro:"Spironolattone 25–50 mg/die", epler:"Eplerenone 50–200 mg/die", bb:"Beta-bloccante, se non già indicato", altri:"Poi: centrale, alfa-bloccante, idralazina, risparmiatore di potassio" };
+      var NOMEP = { spiro:"Spironolattone 25–50 mg/die", epler:"Eplerenone", bb:"Beta-bloccante, se non già indicato", altri:"Poi: centrale, alfa-bloccante, idralazina, risparmiatore di potassio" };
       for (var p = 0; p < cs.passi.length; p++) {
         var st = cs.passi[p], cls = { attuale:"att", escluso:"esc", fatto:"fat", alternativa:"att" }[st.stato] || "dopo";
         var pag = { spiro:ESC + "p. 3980; Rec. Table 30, p. 3981", epler:ESC + "p. 3980; Rec. Table 30, p. 3982", bb:ESC + "Fig. 22, p. 3981; Rec. Table 30, p. 3982", altri:ESC + "Rec. Table 30, p. 3982; p. 3959" }[st.id];
@@ -760,8 +774,8 @@ html.js.motore-ko #nomotore{display:block}
     }
     // la regola renale e del potassio, detta dove governa
     if (cl.cat === "vera") {
-      if (s.egfr !== null && s.egfr < SOGLIE.egfrMRA) hp += nota("stop", "<b>eGFR " + s.egfr + " &lt;30:</b> niente spironolattone né eplerenone — gli MRA steroidei sono controindicati; lo spironolattone è limitato a eGFR ≥30" + pgs(ESC + "p. 3980") + ". Il passo salta gli MRA." + (s.spiro === "corso" ? " <b>Lo spironolattone in corso va rivalutato.</b>" : ""));
-      else if (s.k !== null && s.k > SOGLIE.kSpiro) hp += nota("stop", "<b>K " + nf(s.k) + " &gt;4,5 mmol/L:</b> la fonte limita lo spironolattone a K ≤4,5, perché aumenta il rischio di iperkaliemia, soprattutto insieme ai bloccanti del RAS" + pgs(ESC + "p. 3980") + ". Per l'eplerenone non dà una soglia di potassio: lo strumento non lo propone — " + DV + ".");
+      if (s.egfr !== null && s.egfr < SOGLIE.egfrMRA) hp += nota("stop", "<b>eGFR " + s.egfr + " &lt;30:</b> niente spironolattone né eplerenone — gli MRA steroidei sono controindicati; lo spironolattone è limitato a eGFR ≥30" + pgs(ESC + "p. 3980") + ". Anche la scheda tecnica controindica l'eplerenone sotto 30" + rcp("4.3") + ". Il passo salta gli MRA." + (s.spiro === "corso" ? " <b>Lo spironolattone in corso va rivalutato.</b>" : ""));
+      else if (s.k !== null && s.k > SOGLIE.kSpiro) hp += nota("stop", "<b>K " + nf(s.k) + " &gt;4,5 mmol/L:</b> la fonte limita lo spironolattone a K ≤4,5, perché aumenta il rischio di iperkaliemia, soprattutto insieme ai bloccanti del RAS" + pgs(ESC + "p. 3980") + ". Per l'eplerenone la fonte non dà una soglia. La dà la scheda tecnica: <b>sopra 5,0 non si inizia</b>" + rcp("4.3") + (s.k > SOGLIE.kEpler ? "." : ". Fra 4,5 e 5,0 lo strumento non lo propone: tiene il limite dello spironolattone, scelta nostra."));
     }
     if (cs.passo === "spiro" || cs.passo === "epler") {
       hp += nota("", "<b>Elettroliti e funzione renale</b> subito dopo l'avvio, poi spesso" + pgs(ESC + "p. 3980") + "." + (cs.passo === "spiro" ? " Con eGFR 25–45 il chelante del potassio patiromer ha permesso a più pazienti di continuare lo spironolattone" + pgs(ESC + "p. 3980") + " (dose non nella fonte — " + DV + ")." : ""));
@@ -772,8 +786,22 @@ html.js.motore-ko #nomotore{display:block}
       hp += nota("info", "Effetti antiandrogeni che possono limitarlo: tensione mammaria o ginecomastia (circa 6%), impotenza, irregolarità mestruali" + pgs(ESC + "p. 3980") + ". Se non tollerato per questi, eplerenone.");
     }
     if (cs.passo === "epler") {
-      hp += '<div class="dose"><b>Dose</b> — per abbassare la PA servono dosi alte, <b>50–200 mg/die</b>, spesso in <b>due somministrazioni</b>' + pgs(ESC + "p. 3980; p. 3959") + "; <b>25 mg non ha abbassato la PA</b>" + pgs(ESC + "p. 3959") + dose("epler", "controindicato con eGFR &lt;30 (MRA steroideo)" + pgs(ESC + "p. 3980") + "; sopra 30 aggiustamento e soglia di potassio non riportati — " + DV) + "</div>";
-      hp += nota("info", "In molti paesi l'eplerenone <b>non è registrato</b> per l'ipertensione" + pgs(ESC + "p. 3980") + ".");
+      var de = cs.serveK ? null : doseEpler(s.egfr), dE = DOSI.epler;
+      hp += nota("", "<b>Eplerenone, fuori indicazione in Italia:</b> per la scheda tecnica si usa solo nello scompenso, dopo un infarto recente con LVEF di 40% o meno o in classe NYHA II con LVEF di 30% o meno" + rcp("4.1") + ". L'ipertensione non c'è. Anche la ESC ricorda che in molti paesi <b>non è registrato</b> per l'ipertensione" + pgs(ESC + "p. 3980") + ".");
+      if (!de) hp += nota("stop", "<b>Prima serve il potassio.</b> Senza, lo strumento non dà la dose dell'eplerenone: sopra 5,0 mmol/L non si inizia" + rcp("4.3") + ", e sopra 4,5 lo strumento non lo propone (scelta nostra).");
+      else {
+        hp += '<div class="dose"><b>Dose</b> — vale la scheda tecnica, più prudente della ESC' +
+          '<div><span class="n">Eplerenone</span>: si parte da <b>' + (de.alterni ? "25 mg a giorni alterni" : "25 mg una volta al giorno") + "</b>. " +
+          (de.max === 25 ? "Con il potassio sotto 5,0 si sale a <b>25 mg/die: con questo eGFR è la dose massima</b>, perché dosi più alte non sono state studiate" + rcp("4.2")
+            : (de.alterni ? "Con il potassio sotto 5,0 si sale a 25 mg/die, e poi a <b>50 mg/die, la dose massima</b>" : "Con il potassio sotto 5,0 si sale a <b>50 mg/die, la dose massima</b>, preferibilmente entro 4 settimane") + rcp("4.2") + ". Con diltiazem, verapamil o amiodarone il massimo è 25 mg/die" + rcp("4.2")) + "." +
+          '<br><span class="r">Rene: con eGFR fra 30 e 60 si parte da 25 mg a giorni alterni; sotto 50 non oltre 25 mg/die' + rcp("4.2") + "; sotto 30 è controindicato" + rcp("4.3") + pgs(ESC + "p. 3980") + "</span></div>" +
+          '<div class="muted">Accanto, la ESC 2024: per abbassare la PA possono servire <b>50–200 mg/die</b>, anche in due somministrazioni' + pgs(ESC + "p. 3980; p. 3959") + "; la Tab. S7 scrive " + dE[1] + " · " + dE[2] + " · " + dE[3] + " mg/die" + pgs(dE[5]) + ". Sopra 50 mg/die si esce dalla scheda tecnica: lo strumento non lo propone.</div></div>";
+        hp += de.max === 25
+          ? nota("", "<b>Qui la pressione può non scendere:</b> il massimo è 25 mg/die, e in una metanalisi 25 mg non ha abbassato la PA" + pgs(ESC + "p. 3959") + ". " + (cs.alt ? "L'altra strada della stessa raccomandazione è il beta-bloccante" + pgs(ESC + "Rec. Table 30, p. 3982") + "." : "Se non basta, si passa al gradino dopo dell'elenco."))
+          : nota("info", "In una metanalisi 25 mg non ha abbassato la PA" + pgs(ESC + "p. 3959") + ": è il gradino di partenza, e per la pressione può non bastare.");
+        hp += nota("info", "<b>Potassio:</b> si misura prima, entro la <b>prima settimana</b> e a <b>un mese</b> dall'inizio o da ogni cambio di dose" + rcp("4.2") + ". In corso: <b>sotto 5,0</b> si sale di un gradino, fino al massimo scritto sopra; da <b>5,0 a 5,4</b> la dose resta; da <b>5,5 a 5,9</b> si scende di un gradino, e da 25 mg a giorni alterni si sospende; da <b>6,0 in su</b> si sospende, e si può riprendere da 25 mg a giorni alterni quando scende sotto 5,0" + rcp("4.2, Tab. 1") + ".");
+        hp += nota("stop", "<b>Controindicato</b> con gli inibitori potenti del CYP3A4 (claritromicina, itraconazolo, ketoconazolo, ritonavir e simili)" + rcp("4.3") + ". Con quelli deboli o moderati, come diltiazem, verapamil e amiodarone, non oltre <b>25 mg/die</b>" + rcp("4.2") + ": vale anche per il calcio-antagonista già in corso. <b>Controindicato</b> anche con un'insufficienza epatica grave (Child-Pugh C), con i diuretici risparmiatori di potassio (nella Tab. S7 della ESC lo sono anche spironolattone e amiloride) o gli integratori di potassio, e con un ACE-inibitore e un sartano presi insieme" + rcp("4.3 e 4.5") + ". Lo strumento non li chiede.");
+      }
     }
     if (cs.passo === "bb" || cs.alt === "bb") {
       hp += '<div class="dose"><b>Beta-bloccante</b> — preferito un <b>vasodilatante</b> (labetalolo, carvedilolo, nebivololo)' + pgs(ESC + "p. 3959") + "; abbassa la PA meno dello spironolattone" + pgs(ESC + "p. 3980") + DOSE_LEG +
@@ -819,7 +847,8 @@ html.js.motore-ko #nomotore{display:block}
     var lim = [];
     lim.push("Il <b>rischio CV aumentato</b> non si calcola qui: è una casella (la fonte lo stima con SCORE2, i cui coefficienti non pubblica).");
     lim.push("Farmaci e sostanze che alzano la PA (Suppl. Tab. S4) e cause secondarie (Tab. 13): lo strumento non li elenca; sono cause di resistenza, non di pseudo-resistenza" + pgs(ESC + "Tab. 11, p. 3950") + ".");
-    lim.push("<b>Rene:</b> la fonte dà le soglie per lo spironolattone (eGFR ≥30, K ≤4,5), per gli MRA steroidei (controindicati sotto 30) e per la denervazione (eGFR &lt;40); per gli altri farmaci l'aggiustamento non è riportato — " + DV + ".");
+    lim.push("<b>Rene:</b> la fonte dà le soglie per lo spironolattone (eGFR ≥30, K ≤4,5), per gli MRA steroidei (controindicati sotto 30) e per la denervazione (eGFR &lt;40); per gli altri farmaci, tranne l'eplerenone, l'aggiustamento non è riportato — " + DV + ".");
+    lim.push("<b>Eplerenone:</b> quando darlo e in che ordine lo dice la ESC 2024; dose, rene e potassio li dà la scheda tecnica, la più prudente. La scheda misura il rene con la clearance della creatinina (ClCr 30–60, sotto 50, sotto 30) e solo nella controindicazione scrive l'eGFR sotto 30: <b>lo strumento usa l'eGFR per tutte le soglie</b>, e i due numeri possono essere diversi.");
     if (s.fmod !== "" && s.fmod !== "nd") lim.push("Una sola misura fuori ambulatorio: con ABPM la resistente si conferma se una delle medie supera la sua soglia; qui si inserisce la media scelta.");
     if (cl.cat === "vera" && s.spiro === "corso") lim.push("Spironolattone «in corso»: lo strumento non sa la dose; se è già a 50 mg/die e la PA resta alta, va indicato «non efficace».");
     lim.push("I limiti di plausibilità dei campi (PA 60–300/30–200, eGFR 1–200, K 1,5–9) sono dello strumento, non della fonte.");
@@ -828,7 +857,7 @@ html.js.motore-ko #nomotore{display:block}
     function bar(id, k, t) { var b = el(id); b.className = "cat " + k; b.innerHTML = t; }
     var bc = { vera:["k4", "vera"], apparente:["k2", "apparente"], nondef:["kx", "non definibile"], controllata:["k0", "non resistente"] }[cl.cat];
     bar("barCat", bc ? bc[0] : "kx", bc ? bc[1] : "—");
-    var bp = cs.passo ? (cs.passo === "epler" && cs.alt ? "eplerenone o BB" : { spiro:"spironolattone", epler:"eplerenone", bb:"beta-bloccante", altri:"quinto farmaco" }[cs.passo]) : "—";
+    var bp = cs.passo ? (cs.passo === "epler" ? "eplerenone" + (cs.serveK ? " (serve K)" : "") + (cs.alt ? " o BB" : "") : { spiro:"spironolattone", epler:"eplerenone", bb:"beta-bloccante", altri:"quinto farmaco" }[cs.passo]) : "—";
     bar("barPasso", cs.passo ? "k1" : "kx", bp);
     var br = rd.esito === "no" ? ["k4", "III C"] : rd.esito === "si" ? ["k1", rd.c + " " + rd.l] : rd.esito === "pref" ? ["kx", rd.c + " " + rd.l + " se preferita"] : ["kx", "—"];
     bar("barRdn", br[0], br[1]);
