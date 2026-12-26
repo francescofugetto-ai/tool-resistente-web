@@ -254,7 +254,7 @@ html.js.motore-ko #nomotore{display:block}
   <div class="meta-row">
     <span class="meta-chip"><strong>Fonte</strong> 2024 ESC Guidelines for the management of elevated blood pressure and hypertension, con il supplementare</span>
     <span class="meta-chip"><strong>Calcolo</strong> Tab. 5 p. 3933 · Tab. 10–11 e Rec. Table 12 p. 3950 · Rec. Table 20 p. 3967 · § 9.13 p. 3980 · Fig. 22 e Rec. Table 30 pp. 3981–3982 · Suppl. Tab. S7–S9 pp. 15–16</span>
-    <span class="meta-chip"><strong>Accanto</strong> scheda tecnica dell'eplerenone (4.1–4.5)</span>
+    <span class="meta-chip"><strong>Accanto</strong> schede tecniche dell'eplerenone (4.1–4.5) e dello spironolattone (4.3)</span>
   </div>
 </header>
 
@@ -418,7 +418,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card"><h3>Limiti per questo paziente</h3><ul class="lista" id="limiti"></ul></div>
 
 <div class="foot">
-  <strong>Fonte.</strong> McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018 — soglie fuori ambulatorio (Tab. 5, p. 3933), definizione della resistente (Tab. 10, p. 3950), pseudo-resistenza (Tab. 11, p. 3950), invio al centro (Rec. Table 12, p. 3950), denervazione (Rec. Table 20, p. 3967), terapia della resistente (§ 9.13, p. 3980; Fig. 22 e Rec. Table 30, pp. 3981–3982; § 8.3.4, p. 3959). Dosi dal materiale supplementare della stessa linea guida: Tab. S7 e S8 (pp. 15–16), controindicazioni Tab. S9 (p. 16). Accanto, per l'eplerenone, la scheda tecnica (4.1–4.5; due schede, documenti AIFA del 13/07/2022 e del 19/02/2025), letta il 25/12/2026: vale la più prudente, con la dose della ESC scritta accanto. Ogni numero mostrato porta la pagina o il paragrafo.<br><br>
+  <strong>Fonte.</strong> McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018 — soglie fuori ambulatorio (Tab. 5, p. 3933), definizione della resistente (Tab. 10, p. 3950), pseudo-resistenza (Tab. 11, p. 3950), invio al centro (Rec. Table 12, p. 3950), denervazione (Rec. Table 20, p. 3967), terapia della resistente (§ 9.13, p. 3980; Fig. 22 e Rec. Table 30, pp. 3981–3982; § 8.3.4, p. 3959). Dosi dal materiale supplementare della stessa linea guida: Tab. S7 e S8 (pp. 15–16), controindicazioni Tab. S9 (p. 16). Accanto, per l'eplerenone, la scheda tecnica (4.1–4.5; due schede, documenti AIFA del 13/07/2022 e del 19/02/2025), letta il 25/12/2026: vale la più prudente, con la dose della ESC scritta accanto; per lo spironolattone, la sola controindicazione sotto 30 (4.3), letta il 26/12/2026. Ogni numero mostrato porta la pagina o il paragrafo.<br><br>
   Strumento personale di studio e consultazione: <strong>non sostituisce il giudizio clinico né la scheda tecnica</strong>. Dove la fonte non dice come la dose cambia con il rene, lo strumento scrive «DA VERIFICARE» e non mette un numero. Non salva i dati e non li invia in rete.
 </div>
 
@@ -774,7 +774,7 @@ html.js.motore-ko #nomotore{display:block}
     }
     // la regola renale e del potassio, detta dove governa
     if (cl.cat === "vera") {
-      if (s.egfr !== null && s.egfr < SOGLIE.egfrMRA) hp += nota("stop", "<b>eGFR " + s.egfr + " &lt;30:</b> niente spironolattone né eplerenone — gli MRA steroidei sono controindicati; lo spironolattone è limitato a eGFR ≥30" + pgs(ESC + "p. 3980") + ". Anche la scheda tecnica controindica l'eplerenone sotto 30" + rcp("4.3") + ". Il passo salta gli MRA." + (s.spiro === "corso" ? " <b>Lo spironolattone in corso va rivalutato.</b>" : ""));
+      if (s.egfr !== null && s.egfr < SOGLIE.egfrMRA) hp += nota("stop", "<b>eGFR " + s.egfr + " &lt;30:</b> niente spironolattone né eplerenone — gli MRA steroidei sono controindicati; lo spironolattone è limitato a eGFR ≥30" + pgs(ESC + "p. 3980") + ". Anche le schede tecniche dello spironolattone e dell'eplerenone li controindicano sotto 30" + rcp("4.3") + ". Il passo salta gli MRA." + (s.spiro === "corso" ? " <b>Lo spironolattone in corso va rivalutato.</b>" : ""));
       else if (s.k !== null && s.k > SOGLIE.kSpiro) hp += nota("stop", "<b>K " + nf(s.k) + " &gt;4,5 mmol/L:</b> la fonte limita lo spironolattone a K ≤4,5, perché aumenta il rischio di iperkaliemia, soprattutto insieme ai bloccanti del RAS" + pgs(ESC + "p. 3980") + ". Per l'eplerenone la fonte non dà una soglia. La dà la scheda tecnica: <b>sopra 5,0 non si inizia</b>" + rcp("4.3") + (s.k > SOGLIE.kEpler ? "." : ". Fra 4,5 e 5,0 lo strumento non lo propone: tiene il limite dello spironolattone, scelta nostra."));
     }
     if (cs.passo === "spiro" || cs.passo === "epler") {
